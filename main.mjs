@@ -27,7 +27,7 @@ import { fileURLToPath } from "node:url";
 const INDEX_URL = "https://ziglang.org/download/index.json";
 const MIRROR_LIST_URL = "https://ziglang.org/download/community-mirrors.txt";
 const SOURCE_TAG = "github-orchengine-setup-zig";
-const USER_AGENT = "OrchEngine/setup-zig";
+const USER_AGENT = "thalamihq/setup-zig";
 // Zig's release-signing public key, as published on https://ziglang.org/download
 const RELEASE_KEY = "RWSGOq2NVecA2UPNdBUZykf1CCb147pkmdtYxgb3Ti+JO/wCYvhbAb/U";
 // DER SubjectPublicKeyInfo header for an Ed25519 key; the raw 32-byte key
