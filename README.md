@@ -6,7 +6,7 @@ Install an exact Zig release on a GitHub Actions runner and add it to
 ```yaml
 steps:
   - uses: actions/checkout@v7
-  - uses: OrchEngine/setup-zig@v1
+  - uses: thalamihq/setup-zig@v1
     with:
       version: 0.17.1
   - run: zig build
